@@ -1,0 +1,7 @@
+name: TheVanillaEnchants
+main: the/enchants/Loader
+api: [4.0.0, 5.0.0]
+version: 0.1-Alpha
+
+author: grakenbr
+description: A plugin that adds vanilla enchantments with custom gui to PocketMine-MP.
